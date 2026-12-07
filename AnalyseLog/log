@@ -1,0 +1,7 @@
+[
+    "INFO Benutzer angemeldet",
+    "ERROR Datenbank nicht erreichbar",
+    "INFO Datei gespeichert",
+    "ERROR API Timeout",
+    "WARNING Speicher fast voll"
+]
